@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*.key
+*.pem
+node_modules/
+dist/
+*.ait
